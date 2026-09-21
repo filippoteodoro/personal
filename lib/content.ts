@@ -56,6 +56,7 @@ const social: SocialLink[] = [
   { label: 'X', url: 'https://x.com/FilippoTeodoro' },
   { label: 'Facebook', url: 'https://www.facebook.com/teodorofilippo' },
   { label: 'GitHub', url: 'https://github.com/filippoteodoro' },
+  { label: 'Stripe', url: 'https://stripe.com/@fildoro' },
 ]
 
 const bioParagraphs: BioParagraph[] = [
