@@ -61,16 +61,18 @@ const social: SocialLink[] = [
 
 const bioParagraphs: BioParagraph[] = [
   [
-    { type: 'text', value: 'Hello! I\'m Filippo Teodoro. I live in Milan and I am the #1 Milan employee of ' },
+    { type: 'text', value: 'Hello! I live in Milan and I am the #1 Italian hire of ' },
     { type: 'link', label: 'Legora', url: 'https://legora.com/' },
     { type: 'text', value: '.' },
   ],
   [
-    { type: 'text', value: 'On the side I love to build things online and I run my own algorithmic hedge fund. I developed my corporate skills at ' },
+    { type: 'text', value: 'On the side I love to build things online and I run my own mini hedge fund. I developed my corporate skills at ' },
+    { type: 'link', label: 'Sky', url: 'https://www.sky.it/' },
+    { type: 'text', value: ', ' },
     { type: 'link', label: 'McKinsey', url: 'https://www.mckinsey.com/it/our-work/private-equity' },
     { type: 'text', value: ' and ' },
     { type: 'link', label: 'Bain', url: 'https://www.bain.com/industry-expertise/private-equity/' },
-    { type: 'text', value: ', in the private equity practices. There I learned what high standards mean, but also that slides and excels would only take me so far. Before that, I worked at ' },
+    { type: 'text', value: ', in the strategy and private equity fields. There I learned what high standards mean, but also that slides and excels would only take me so far. Before that, I worked at ' },
     { type: 'link', label: 'Amazon', url: 'https://www.amazon.jobs/en/location/luxembourg-city-luxembourg' },
     { type: 'text', value: ', a machine learning ' },
     { type: 'link', label: 'hedge fund', url: 'https://www.euklid.uk.com/' },
