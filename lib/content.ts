@@ -72,7 +72,7 @@ const bioParagraphs: BioParagraph[] = [
     { type: 'link', label: 'McKinsey', url: 'https://www.mckinsey.com/it/our-work/private-equity' },
     { type: 'text', value: ' and ' },
     { type: 'link', label: 'Bain', url: 'https://www.bain.com/industry-expertise/private-equity/' },
-    { type: 'text', value: ', in the strategy and private equity fields. There I learned what high standards mean, but also that slides and excels would only take me so far. Before that, I worked at ' },
+    { type: 'text', value: ', in the strategy and private equity teams. There I learned what high standards mean, but also that slides and excels would only take me so far. Before that, I worked at ' },
     { type: 'link', label: 'Amazon', url: 'https://www.amazon.jobs/en/location/luxembourg-city-luxembourg' },
     { type: 'text', value: ', a machine learning ' },
     { type: 'link', label: 'hedge fund', url: 'https://www.euklid.uk.com/' },
