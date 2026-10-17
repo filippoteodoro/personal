@@ -61,9 +61,9 @@ const social: SocialLink[] = [
 
 const bioParagraphs: BioParagraph[] = [
   [
-    { type: 'text', value: 'Hello! I\'m Filippo. I live in Milan and I am the #1 Italian hire of ' },
+    { type: 'text', value: 'Hello! I\'m Filippo, I am in the Growth team at ' },
     { type: 'link', label: 'Legora', url: 'https://legora.com/' },
-    { type: 'text', value: '.' },
+    { type: 'text', value: ' Milan' },
   ],
   [
     { type: 'text', value: 'On the side I love to build things online and I run my own mini hedge fund. I developed my corporate skills at ' },
