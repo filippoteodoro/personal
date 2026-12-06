@@ -61,43 +61,43 @@ const social: SocialLink[] = [
 
 const bioParagraphs: BioParagraph[] = [
   [
-    { type: 'text', value: 'Hello! I\'m Filippo, I am in the Growth team at ' },
+    { type: 'text', value: 'Hello! I\'m Filippo. I am in the Growth team at ' },
     { type: 'link', label: 'Legora', url: 'https://legora.com/' },
-    { type: 'text', value: ' Milan' },
+    { type: 'text', value: ' in Milan.' },
   ],
   [
-    { type: 'text', value: 'On the side I love to build things online and I run my own mini hedge fund. I developed my corporate skills at ' },
+    { type: 'text', value: 'On the side I love to build things online and I run my own mini hedge fund. I learned the corporate craft at ' },
     { type: 'link', label: 'Sky', url: 'https://www.sky.it/' },
     { type: 'text', value: ', ' },
     { type: 'link', label: 'McKinsey', url: 'https://www.mckinsey.com/it/our-work/private-equity' },
     { type: 'text', value: ' and ' },
     { type: 'link', label: 'Bain', url: 'https://www.bain.com/industry-expertise/private-equity/' },
-    { type: 'text', value: ', in the strategy and private equity teams. There I learned what high standards mean, but also that slides and excels would only take me so far. Before that, I worked at ' },
+    { type: 'text', value: ', in the strategy and private equity teams. There I learned what high standards mean, but also that slides and spreadsheets would only take me so far. Before that, I worked at ' },
     { type: 'link', label: 'Amazon', url: 'https://www.amazon.jobs/en/location/luxembourg-city-luxembourg' },
-    { type: 'text', value: ', a machine learning ' },
+    { type: 'text', value: ', at a machine learning ' },
     { type: 'link', label: 'hedge fund', url: 'https://www.euklid.uk.com/' },
-    { type: 'text', value: ' in London and several startups.' },
+    { type: 'text', value: ' in London and at several startups.' },
   ],
   [
-    { type: 'text', value: 'I grew up in a small town near Rome called Viterbo and used the internet to make it feel much bigger by launching ventures, learning about the world and playing video games. At the first opportunity I had, I flew as far from home as I could: I spent my first year of university in Buenos Aires, where I consolidated my confidence and realised that, if I was willing to give it a chance, the world could always teach me something I didn\'t know about myself. Then I also studied in Barcelona, Singapore <3 and Paris.' },
+    { type: 'text', value: 'I grew up in a small town near Rome called Viterbo and used the internet to make it feel much bigger by launching ventures, learning about the world and playing video games. At the first opportunity I had, I flew as far from home as I could: I spent my first year of university in Buenos Aires, where I built my confidence and realised that, if I was willing to give it a chance, the world could always teach me something I didn\'t know about myself. Later I studied in Barcelona, Singapore <3 and Paris.' },
   ],
   [
-    { type: 'text', value: 'Outside of work I love cultures, nature, sports, health, tech, finance, design, geopolitics, startups, music, fashion...' },
+    { type: 'text', value: 'I am curious about cultures, nature, sports, health, tech, finance, design, geopolitics, startups, music, fashion...' },
   ],
 ]
 
 export const content: SiteContent = {
   name: 'Filippo Teodoro',
   location: 'Milan, Italy',
-  description: 'Strategy at Sky. Builder. Curious about everything.',
-  currentRole: 'Strategy Manager at Sky (CEO/CTO office), Milan',
+  description: 'Growth at Legora. Builder. Curious about everything.',
+  currentRole: 'Engagement Manager at Legora, Milan',
   bioParagraphs,
   bio: bioParagraphs.map(getBioParagraphText),
   interests: ['cultures', 'nature', 'sports', 'health', 'tech', 'finance', 'design', 'geopolitics', 'startups', 'music', 'fashion'],
   social,
   schema: {
-    jobTitle: 'Strategy Manager',
-    worksFor: 'Sky',
+    jobTitle: 'Engagement Manager',
+    worksFor: 'Legora',
     alumniOf: ['University of Bologna', 'ESSEC Business School'],
     addressLocality: 'Milan',
     addressCountry: 'IT',
