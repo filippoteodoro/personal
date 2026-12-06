@@ -79,7 +79,7 @@ const bioParagraphs: BioParagraph[] = [
     { type: 'text', value: ' in London and at several startups.' },
   ],
   [
-    { type: 'text', value: 'I grew up in a modest family in a small town near Rome called Viterbo and used the internet to make it feel much bigger by launching ventures, learning about the world and playing video games. At the first opportunity I had, I flew as far from home as I could: I spent my first year of university in Buenos Aires, where I built my confidence and realised that, if I was willing to give it a chance, the world could always teach me something I didn\'t know about myself. Later I studied in Barcelona, Singapore <3 and Paris.' },
+    { type: 'text', value: 'I grew up in a simple family in a small town near Rome called Viterbo and used the internet to make it feel much bigger by launching ventures, learning about the world and playing video games. At the first opportunity I had, I flew as far from home as I could: I spent my first year of university in Buenos Aires, where I built my confidence and realised that, if I was willing to give it a chance, the world could always teach me something I didn\'t know about myself. Later I studied in Barcelona, Singapore <3 and Paris.' },
   ],
   [
     { type: 'text', value: 'I am curious about cultures, nature, sports, health, tech, finance, design, geopolitics, startups, music, fashion...' },
