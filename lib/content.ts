@@ -27,6 +27,7 @@ type SiteSchema = {
 
 type SiteContent = {
   name: string
+  twitterHandle: string
   location: string
   description: string
   currentRole: string
@@ -88,6 +89,7 @@ const bioParagraphs: BioParagraph[] = [
 
 export const content: SiteContent = {
   name: 'Filippo Teodoro',
+  twitterHandle: '@FilippoTeodoro',
   location: 'Milan, Italy',
   description: 'Growth at Legora. Builder. Curious about everything.',
   currentRole: 'Engagement Manager at Legora, Milan',

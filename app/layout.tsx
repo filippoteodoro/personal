@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: content.name,
     description: content.description,
-    creator: '@FilippoTeodoro',
+    creator: content.twitterHandle,
   },
   robots: { index: true, follow: true },
 }

@@ -8,7 +8,7 @@ Personal website built with Next.js and deployed on Vercel.
 |---|---|
 | Framework | Next.js (App Router) |
 | Styling | Tailwind CSS |
-| Font | Courier Prime (Google Fonts) |
+| Font | SF Mono (local OTF in `app/fonts/`) |
 | Contact form | Web3Forms |
 | Spam protection | Google reCAPTCHA v3 (server-side verification) |
 | Analytics | Google Analytics 4 + Vercel Web Analytics |
@@ -20,10 +20,12 @@ Personal website built with Next.js and deployed on Vercel.
 app/
   api/verify-captcha/route.ts  # Server-side reCAPTCHA verification
   components/ContactForm.tsx   # Contact form UI + client-side token flow
-  icon.tsx                     # Dynamic favicon
-  llms.txt/route.ts            # Dynamic llms.txt
+  components/Deferred*.tsx     # Lazy loaders for the form and analytics
+  fonts/                       # SF Mono OTF files
+  icon.tsx                     # Generated favicon
+  llms.txt/route.ts            # Generated llms.txt
   layout.tsx                   # Root layout, metadata, analytics
-  page.tsx                     # Homepage
+  page.tsx                     # Homepage + JSON-LD graph
   robots.ts                    # robots.txt
   sitemap.ts                   # sitemap.xml
 lib/
@@ -45,7 +47,7 @@ npm run dev
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | GA4 measurement ID (public identifier). Leave empty to disable GA. |
 | `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` | reCAPTCHA v3 public site key (safe to expose). |
 | `RECAPTCHA_SECRET_KEY` | reCAPTCHA v3 secret key (server-side only). |
-| `RECAPTCHA_EXPECTED_HOSTNAMES` | Optional comma-separated hostnames to accept in server verification. Defaults to `filippoteodoro.com,localhost`. |
+| `RECAPTCHA_EXPECTED_HOSTNAMES` | Optional comma-separated hostnames to accept in server verification. Defaults to `filippoteodoro.com,localhost`. Subdomains of a listed hostname also pass. |
 | `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | Web3Forms access key (safe to expose). |
 
 Set production values in Vercel -> Project Settings -> Environment Variables.
