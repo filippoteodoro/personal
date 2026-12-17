@@ -11,15 +11,18 @@ type ExternalLinkProps = Readonly<{
   children: React.ReactNode
 }>
 
+const personId = `${content.url}#person`
+const websiteId = `${content.url}#website`
+const profilePageId = `${content.url}#profilepage`
+
 function getPersonJsonLd(): Record<string, unknown> {
   return {
-    '@context': 'https://schema.org',
     '@type': 'Person',
-    '@id': `${content.url}#person`,
+    '@id': personId,
     name: content.name,
     description: content.description,
     url: content.url,
-    mainEntityOfPage: { '@type': 'WebPage', '@id': content.url },
+    mainEntityOfPage: { '@id': profilePageId },
     jobTitle: content.schema.jobTitle,
     worksFor: { '@type': 'Organization', name: content.schema.worksFor },
     address: {
@@ -34,6 +37,36 @@ function getPersonJsonLd(): Record<string, unknown> {
     sameAs: content.social.map(function mapSocialLink(socialLink) {
       return socialLink.url
     }),
+  }
+}
+
+// The site belongs to a person, not a company: the WebSite node names that person as its publisher.
+function getSiteJsonLd(): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': websiteId,
+        url: content.url,
+        name: content.name,
+        description: content.description,
+        inLanguage: 'en',
+        publisher: { '@id': personId },
+        author: { '@id': personId },
+        copyrightHolder: { '@id': personId },
+      },
+      {
+        '@type': 'ProfilePage',
+        '@id': profilePageId,
+        url: content.url,
+        name: content.name,
+        isPartOf: { '@id': websiteId },
+        about: { '@id': personId },
+        mainEntity: { '@id': personId },
+      },
+      getPersonJsonLd(),
+    ],
   }
 }
 
@@ -66,7 +99,7 @@ function renderBioSegment(segment: BioSegment, index: number): React.JSX.Element
 }
 
 export default function Home(): React.JSX.Element {
-  const jsonLd = getPersonJsonLd()
+  const jsonLd = getSiteJsonLd()
 
   return (
     <main className="min-h-screen bg-white dark:bg-gray-950">
