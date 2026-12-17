@@ -24,12 +24,14 @@ app/
   fonts/                       # SF Mono OTF files
   icon.tsx                     # Generated favicon
   llms.txt/route.ts            # Generated llms.txt
+  index.md/route.ts            # Homepage as Markdown (also at / for Accept: text/markdown)
   layout.tsx                   # Root layout, metadata, analytics
   page.tsx                     # Homepage + JSON-LD graph
-  robots.ts                    # robots.txt
+  robots.txt/route.ts          # robots.txt with Content-Signal
   sitemap.ts                   # sitemap.xml
 lib/
   content.ts                   # Source of truth for bio/links/metadata
+  siteMarkdown.ts              # The site as Markdown, from content.ts
 ```
 
 ## Local development

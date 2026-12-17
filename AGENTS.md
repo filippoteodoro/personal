@@ -21,13 +21,15 @@ It drives: page text, Open Graph tags, Twitter card, JSON-LD schema, social nav 
 | `app/globals.css` | Tailwind import + reCAPTCHA badge hidden |
 | `app/icon.tsx` | PNG favicon (32×32) via ImageResponse — edit text/colors here |
 | `app/sitemap.ts` | Auto-generates `/sitemap.xml` |
-| `app/robots.ts` | Auto-generates `/robots.txt` |
-| `app/llms.txt/route.ts` | `/llms.txt`, generated at build time from `lib/content.ts` |
+| `app/robots.txt/route.ts` | `/robots.txt` with the `Content-Signal` line (search and AI answers allowed; no statement on training) |
+| `lib/siteMarkdown.ts` | The site as Markdown, built from `lib/content.ts` |
+| `app/llms.txt/route.ts` | `/llms.txt`, generated at build time from `lib/siteMarkdown.ts` |
+| `app/index.md/route.ts` | `/index.md`: the same Markdown as `text/markdown`; also served at `/` for `Accept: text/markdown` |
 | `app/components/ContactForm.tsx` | Client form: reCAPTCHA token → verify API → Web3Forms |
 | `app/components/DeferredContactForm.tsx` | Loads the form when it nears the viewport (IntersectionObserver) or on click |
 | `app/components/DeferredAnalytics.tsx` | Loads GA4 and Vercel Analytics after a delay or on the first key or pointer input |
 | `app/api/verify-captcha/route.ts` | Server-side reCAPTCHA v3 token verification |
-| `next.config.ts` | Security headers (X-Frame-Options, Referrer-Policy, etc.), `/favicon.ico` rewrite |
+| `next.config.ts` | Security headers, the `Link` header that points agents to the Markdown files, the Markdown and `/favicon.ico` rewrites |
 
 ## Contact form flow
 
